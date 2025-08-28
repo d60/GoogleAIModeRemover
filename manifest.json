@@ -1,0 +1,17 @@
+{
+    "name": "Google AI Mode Remover",
+    "version": "1.0",
+    "manifest_version": 3,
+    "description": "Google AI Mode Remover",
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.google.com/search?*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_start"
+        }
+    ]
+}
