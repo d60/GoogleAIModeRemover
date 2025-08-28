@@ -5,7 +5,7 @@ const observer = new MutationObserver(() => {
     }
     const first = navi.firstChild;
     if (first.querySelector('span').innerText == 'AI Mode') {
-        first.remove();
+        first.style.order = '99';
     }
     observer.disconnect();
 });
