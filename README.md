@@ -3,7 +3,7 @@
 ## Features
 - **Move the AI Mode tab to a different location**
 
-OR
+- OR
 
 - **Remove the AI Mode tab**
 
